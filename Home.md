@@ -1,0 +1,2 @@
+Welcome to the HERASAT wiki!
+El **Proyecto HERA** tiene como objetivo democratizar el acceso al espacio para los radioaficionados. Diseñamos un satélite 1U robusto y funcional, enfocado en proporcionar un repetidor de banda cruzada en FM y un módulo APRS para la comunidad, usando componentes accesibles y un diseño modular que cualquier aficionado avanzado podría entender.
